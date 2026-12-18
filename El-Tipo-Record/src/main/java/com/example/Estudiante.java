@@ -32,6 +32,18 @@
 
 package com.example;
 
-public record Estudiante() {
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+public record Estudiante(
+		String nombre, 
+		String apellido1, 
+		String apellido2,
+		Genero genero,
+		int totalAsignaturas,
+		LocalDate fechaAlta,
+		LocalDate fechaNacimiento,
+		Facultad facultad,
+		BigDecimal beca) {
 
 }
