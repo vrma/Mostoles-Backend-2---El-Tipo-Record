@@ -1,10 +1,3 @@
-import java.math.BigDecimal;
-import java.time.LocalDate;
-
-import com.example.Estudiante;
-import com.example.Facultad;
-import com.example.Genero;
-
 void main() {
 	
 	/* Ejemplo del tipo BigDecimal, especialmente creado para almacenar 
